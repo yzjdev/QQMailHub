@@ -1,0 +1,22 @@
+# 忽略本机运行数据与构建产物
+maildata/
+log.txt
+
+# 构建产物
+*.exe
+*.zip
+
+# WebView2 二进制依赖（按 README 自行准备，不入库）
+Microsoft.Web.WebView2.*.dll
+WebView2Loader.dll
+
+# 文档配图临时文件
+_shot*.html
+docs/screenshots/*.tmp.png
+
+# 编辑器/系统
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
