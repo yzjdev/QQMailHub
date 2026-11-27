@@ -17,13 +17,13 @@ QQMailHub 面向一个明确的使用场景：在桌面端翻看 QQ 邮箱的收
 
 三栏布局，账号 / 邮件列表 / 正文各自独立滚动：
 
-![主界面](docs/screenshots/01-main.png)
+![主界面](docs/screenshots/overview.png)
 
 添加账号只需 QQ 邮箱地址 + 网页版生成的授权码：
 
-![添加账号](docs/screenshots/02-add-account.png)
+![添加账号](docs/screenshots/add-account.png)
 
-> 截图内的账号、邮件与授权码均为演示数据。
+> 截图为演示环境：账号为 `demo.one@qq.com` 这类虚构别名，头像不加载真实图片，邮件与授权码均为合成内容。
 
 ## 功能
 
@@ -37,7 +37,7 @@ QQMailHub 面向一个明确的使用场景：在桌面端翻看 QQ 邮箱的收
 - 未读圆点、发件人、主题、日期一屏显示
 - 点击邮件即标记为已读的**只是本地缓存状态**，不写回服务器
 
-![邮件列表](docs/screenshots/03-inbox.png)
+![邮件列表](docs/screenshots/inbox.png)
 
 **正文**
 - 富文本按原样式渲染（WebView2 承载），图片、表格自动适配宽度，超宽内容等比缩放而不是出横向滚动条
@@ -45,7 +45,7 @@ QQMailHub 面向一个明确的使用场景：在桌面端翻看 QQ 邮箱的收
 - 正文渲染前剔除 `script` / `iframe` / `object` 与 `on*` 事件属性，邮件里的代码不会在本地执行
 - 附件以标签形式列出（当前不支持下载）
 
-![正文渲染](docs/screenshots/04-body.png)
+![正文渲染](docs/screenshots/reader.png)
 
 ## 快速开始
 
@@ -149,6 +149,7 @@ C#  → JS   status / accounts / list / more / mail / seen / toast / form
 ## License
 
 [MIT](LICENSE) © 2026 yzjdev
+
 
 
 
