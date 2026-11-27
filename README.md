@@ -4,6 +4,8 @@
 
 A lightweight read-only QQ Mail viewer for Windows. Single exe, three-pane UI, plain IMAP with `BODY.PEEK[]` so nothing is ever marked as read on the server.
 
+[下载 v1.0.0（Windows x64）](https://github.com/yzjdev/QQMailHub/raw/main/dist/QQMailHub-v1.0.0-win-x64.zip)
+
 ## 定位与取舍
 
 QQMailHub 面向一个明确的使用场景：在桌面端翻看 QQ 邮箱的收件箱，同时让读信这个动作不改变服务端状态。
@@ -49,7 +51,7 @@ QQMailHub 面向一个明确的使用场景：在桌面端翻看 QQ 邮箱的收
 
 ## 快速开始
 
-1. 下载发布包，解压到任意可写目录（不要放在 `Program Files`）
+1. 下载 [发布包](https://github.com/yzjdev/QQMailHub/raw/main/dist/QQMailHub-v1.0.0-win-x64.zip)，解压到任意可写目录（不要放在 `Program Files`）
 2. 双击 `QQ邮箱查看.exe`
 3. 在 QQ 邮箱网页版「设置 → 账号 → IMAP/SMTP 服务」开启服务并生成授权码
 4. 点「+ 添加」，填入邮箱地址与授权码
@@ -149,6 +151,7 @@ C#  → JS   status / accounts / list / more / mail / seen / toast / form
 ## License
 
 [MIT](LICENSE) © 2026 yzjdev
+
 
 
 

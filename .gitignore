@@ -5,6 +5,7 @@ log.txt
 # 构建产物
 *.exe
 *.zip
+!dist/*.zip
 
 # WebView2 二进制依赖（按 README 自行准备，不入库）
 Microsoft.Web.WebView2.*.dll
@@ -20,3 +21,4 @@ docs/screenshots/*.tmp.png
 *.user
 Thumbs.db
 desktop.ini
+
